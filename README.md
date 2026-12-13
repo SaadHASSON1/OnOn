@@ -15,6 +15,16 @@ Always on top لأي نافذة على الماك، من غير ما تطفي SI
 
 Raycast / Alfred / Shortcuts: `open onon://toggle` · `onon://ghost` · `onon://hide` · `onon://unpin-all` · `onon://app?bundle=com.apple.calculator` · `onon://video` · `onon://open?url=…`
 
+## التنزيل
+
+1. نزّل **OnOn.zip** من [آخر نسخة](https://github.com/SaadHASSON1/OnOn/releases/latest)، وفكّو، وانقل **OnOn.app** لمجلد **Applications**.
+2. أول مرة بتفتحو، الماك رح يمنعو لأنو مش موقّع بحساب مطوّر من Apple. افتح **System Settings ← Privacy & Security**، وانزل لتحت واكبس **Open Anyway** جنب OnOn.
+   - أو من الـ Terminal: `xattr -dr com.apple.quarantine /Applications/OnOn.app`
+3. عطي OnOn إذن **Screen Recording** وإذن **Accessibility**، وسكّرو وافتحو من جديد.
+4. أيقونة الدبوس 📌 بتطلع بشريط القوائم فوق. إذا ما بيّنت، افتح OnOn مرة تانية بتطلعلك الإعدادات.
+
+بيشتغل على macOS 15 وأحدث، على ماكات Apple Silicon وIntel.
+
 ## Build
 ```bash
 ./build.sh              # build, install to /Applications, launch
